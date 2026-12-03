@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/reel/:id",    "destination": "/reel/index.html" },
+    { "source": "/profile/:id", "destination": "/profile/index.html" }
+  ]
+}

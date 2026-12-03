@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abihaniexpress.com.ng/sitemap.xml
